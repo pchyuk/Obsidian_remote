@@ -75,7 +75,7 @@
             }
           },
           {
-            "id": "bcb6901571e03815",
+            "id": "af8f7ff0d0ffcd45",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -207,7 +207,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 283.5
+    "width": 283.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
