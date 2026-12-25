@@ -20,21 +20,8 @@
               "icon": "lucide-file",
               "title": "26.12 한국에너지기술연구원 자기소개서"
             }
-          },
-          {
-            "id": "c67c84b38f22ee51",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "릴리즈 노트 1.15.1"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -99,8 +86,7 @@
               "title": "Navigator"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -139,6 +125,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "26년 하반기/26.12 한국에너지기술연구원 자기소개서.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -238,7 +225,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c67c84b38f22ee51",
+  "active": "451fac1e529412fe",
   "lastOpenFiles": [
     "26년 하반기/26.7 한국재정정보원 자기소개서.md",
     "기타/자소서 예상 질문 + 면접 대비.md",
