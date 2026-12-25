@@ -63,8 +63,7 @@
               "title": "한국고용정보원 자기소개서"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -168,7 +167,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "26년 상반기(26-1)/한국고용정보원 자기소개서.md",
+                "file": "26년 하반기/26.12 한국에너지기술연구원 자기소개서.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -268,11 +267,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "35ce992475a20e02",
+  "active": "110a84925b7dffdd",
   "lastOpenFiles": [
+    "26년 상반기(26-1)/한국고용정보원 자기소개서.md",
     "26년 하반기/26.7 한국재정정보원 자기소개서.md",
     "26년 상반기(26-1)/충북대학교병원 자기소개서.md",
-    "26년 상반기(26-1)/한국고용정보원 자기소개서.md",
     "26년 하반기/26.12 한국에너지기술연구원 자기소개서.md",
     "기타/자소서 예상 질문 + 면접 대비.md",
     "26년 하반기/26.6 기술보증기금 자기소개서.md",
