@@ -15,10 +15,25 @@
               "state": {
                 "file": "26년 하반기/26.12 한국에너지기술연구원 자기소개서.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "26.12 한국에너지기술연구원 자기소개서"
+            }
+          },
+          {
+            "id": "d53e826621e71ecc",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "릴리즈 노트 1.16.2"
             }
           },
           {
@@ -64,7 +79,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -120,7 +135,7 @@
             }
           },
           {
-            "id": "562fe8bda8af1d0d",
+            "id": "40d51ea3a40624d2",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -129,7 +144,8 @@
               "title": "Navigator"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -168,7 +184,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "26년 상반기(26-1)/한국고용정보원 자기소개서.md",
+                "file": "26년 하반기/26.12 한국에너지기술연구원 자기소개서.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -229,7 +245,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       },
       {
         "id": "6ba60da27ab7663a",
@@ -268,11 +284,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "35ce992475a20e02",
+  "active": "d53e826621e71ecc",
   "lastOpenFiles": [
+    "26년 상반기(26-1)/한국고용정보원 자기소개서.md",
     "26년 하반기/26.12 한국에너지기술연구원 자기소개서.md",
     "26년 하반기/26.7 한국재정정보원 자기소개서.md",
-    "26년 상반기(26-1)/한국고용정보원 자기소개서.md",
     "26년 상반기(26-1)/충북대학교병원 자기소개서.md",
     "기타/자소서 예상 질문 + 면접 대비.md",
     "26년 하반기/26.6 기술보증기금 자기소개서.md",
